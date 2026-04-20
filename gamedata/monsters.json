@@ -1,0 +1,108 @@
+[
+  {
+    "id": "goblin",
+    "name": "Goblin",
+    "level_range": [1, 3],
+    "hp": 30,
+    "attack": 8,
+    "defense": 3,
+    "xp_reward": 25,
+    "gold_reward_min": 3,
+    "gold_reward_max": 8,
+    "abilities": [],
+    "drop_table": [
+      {"item_id": "health_potion_small", "weight": 30},
+      {"item_id": "leather_scraps",      "weight": 20},
+      {"item_id": "rusty_dagger",        "weight": 10}
+    ]
+  },
+  {
+    "id": "orc",
+    "name": "Orc Warrior",
+    "level_range": [3, 6],
+    "hp": 70,
+    "attack": 16,
+    "defense": 8,
+    "xp_reward": 60,
+    "gold_reward_min": 8,
+    "gold_reward_max": 18,
+    "abilities": [],
+    "drop_table": [
+      {"item_id": "health_potion_small",  "weight": 25},
+      {"item_id": "health_potion_medium", "weight": 10},
+      {"item_id": "iron_sword",           "weight": 8},
+      {"item_id": "iron_shield",          "weight": 6}
+    ]
+  },
+  {
+    "id": "skeleton",
+    "name": "Skeleton Archer",
+    "level_range": [2, 5],
+    "hp": 45,
+    "attack": 14,
+    "defense": 5,
+    "xp_reward": 45,
+    "gold_reward_min": 5,
+    "gold_reward_max": 12,
+    "abilities": [],
+    "drop_table": [
+      {"item_id": "health_potion_small", "weight": 20},
+      {"item_id": "bone_arrow",          "weight": 30},
+      {"item_id": "shortbow",            "weight": 5}
+    ]
+  },
+  {
+    "id": "cave_troll",
+    "name": "Cave Troll",
+    "level_range": [5, 8],
+    "hp": 140,
+    "attack": 22,
+    "defense": 12,
+    "xp_reward": 120,
+    "gold_reward_min": 15,
+    "gold_reward_max": 30,
+    "abilities": [],
+    "drop_table": [
+      {"item_id": "health_potion_medium", "weight": 30},
+      {"item_id": "health_potion_large",  "weight": 10},
+      {"item_id": "troll_hide",           "weight": 20},
+      {"item_id": "enchanted_ring",       "weight": 3}
+    ]
+  },
+  {
+    "id": "dark_mage",
+    "name": "Dark Mage",
+    "level_range": [7, 10],
+    "hp": 90,
+    "attack": 30,
+    "defense": 6,
+    "xp_reward": 180,
+    "gold_reward_min": 20,
+    "gold_reward_max": 50,
+    "abilities": [],
+    "drop_table": [
+      {"item_id": "health_potion_medium",  "weight": 20},
+      {"item_id": "mana_crystal",          "weight": 25},
+      {"item_id": "spellbook_fire",        "weight": 8},
+      {"item_id": "legendary_staff",       "weight": 1}
+    ]
+  },
+  {
+    "id": "dungeon_boss",
+    "name": "Dungeon Lord",
+    "level_range": [9, 10],
+    "hp": 250,
+    "attack": 35,
+    "defense": 18,
+    "xp_reward": 500,
+    "gold_reward_min": 60,
+    "gold_reward_max": 120,
+    "abilities": [],
+    "drop_table": [
+      {"item_id": "health_potion_large",  "weight": 40},
+      {"item_id": "legendary_sword",      "weight": 5},
+      {"item_id": "legendary_armor",      "weight": 5},
+      {"item_id": "dungeon_trophy",       "weight": 100}
+    ]
+  }
+]

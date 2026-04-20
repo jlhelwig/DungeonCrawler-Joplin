@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env
+.env.local
+.env.test
+.env.production
+
+# Joplin COS — never commit secrets or local indexes
+.joplin_rag/
+.chroma/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/settings.json
+.idea/
+
+# Database (runtime artifact — not committed)
+*.db
+
+# Build / dist
+dist/
+build/
+*.egg-info/
+node_modules/

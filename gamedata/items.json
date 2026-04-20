@@ -1,0 +1,138 @@
+[
+  {
+    "id": "health_potion_small",
+    "name": "Small Health Potion",
+    "type": "consumable",
+    "rarity": "common",
+    "effect": {"heal": 30},
+    "value": 10
+  },
+  {
+    "id": "health_potion_medium",
+    "name": "Medium Health Potion",
+    "type": "consumable",
+    "rarity": "common",
+    "effect": {"heal": 60},
+    "value": 25
+  },
+  {
+    "id": "health_potion_large",
+    "name": "Large Health Potion",
+    "type": "consumable",
+    "rarity": "uncommon",
+    "effect": {"heal": 120},
+    "value": 60
+  },
+  {
+    "id": "rusty_dagger",
+    "name": "Rusty Dagger",
+    "type": "weapon",
+    "rarity": "common",
+    "effect": {"attack": 2},
+    "value": 5
+  },
+  {
+    "id": "iron_sword",
+    "name": "Iron Sword",
+    "type": "weapon",
+    "rarity": "common",
+    "effect": {"attack": 6},
+    "value": 30
+  },
+  {
+    "id": "iron_shield",
+    "name": "Iron Shield",
+    "type": "armor",
+    "rarity": "common",
+    "effect": {"defense": 4},
+    "value": 25
+  },
+  {
+    "id": "leather_scraps",
+    "name": "Leather Scraps",
+    "type": "material",
+    "rarity": "common",
+    "effect": {},
+    "value": 3
+  },
+  {
+    "id": "bone_arrow",
+    "name": "Bone Arrows (x10)",
+    "type": "material",
+    "rarity": "common",
+    "effect": {},
+    "value": 4
+  },
+  {
+    "id": "shortbow",
+    "name": "Shortbow",
+    "type": "weapon",
+    "rarity": "common",
+    "effect": {"attack": 5},
+    "value": 28
+  },
+  {
+    "id": "troll_hide",
+    "name": "Troll Hide",
+    "type": "material",
+    "rarity": "uncommon",
+    "effect": {},
+    "value": 20
+  },
+  {
+    "id": "enchanted_ring",
+    "name": "Enchanted Ring",
+    "type": "accessory",
+    "rarity": "rare",
+    "effect": {"attack": 3, "defense": 3},
+    "value": 150
+  },
+  {
+    "id": "mana_crystal",
+    "name": "Mana Crystal",
+    "type": "material",
+    "rarity": "uncommon",
+    "effect": {},
+    "value": 35
+  },
+  {
+    "id": "spellbook_fire",
+    "name": "Spellbook: Fireball",
+    "type": "accessory",
+    "rarity": "rare",
+    "effect": {"attack": 8},
+    "value": 200
+  },
+  {
+    "id": "legendary_staff",
+    "name": "Staff of Eternal Flame",
+    "type": "weapon",
+    "rarity": "legendary",
+    "effect": {"attack": 20, "defense": 5},
+    "value": 1000
+  },
+  {
+    "id": "legendary_sword",
+    "name": "Sword of the Dungeon Lord",
+    "type": "weapon",
+    "rarity": "legendary",
+    "effect": {"attack": 22, "defense": 8},
+    "value": 1200
+  },
+  {
+    "id": "legendary_armor",
+    "name": "Armor of the Dungeon Lord",
+    "type": "armor",
+    "rarity": "legendary",
+    "effect": {"defense": 20, "max_hp": 50},
+    "value": 1200
+  },
+  {
+    "id": "dungeon_trophy",
+    "name": "Dungeon Lord's Trophy",
+    "type": "material",
+    "rarity": "legendary",
+    "effect": {},
+    "value": 500
+  }
+]

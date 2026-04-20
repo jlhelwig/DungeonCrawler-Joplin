@@ -1,0 +1,10 @@
+# Project dependencies — add as you build
+# fastapi
+# uvicorn[standard]
+# sqlalchemy
+# pydantic
+
+# Joplin COS compliance engine (dev/CI)
+chromadb
+google-genai
+anthropic
